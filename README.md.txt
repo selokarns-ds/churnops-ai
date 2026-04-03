@@ -5,7 +5,8 @@
 ![Power BI](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 
 ## 📌 Executive Summary
-Customer retention is significantly more cost-effective than customer acquisition in the telecommunications industry. **AdvDab** is an end-to-end Machine Learning and Business Intelligence solution designed to identify high-risk customers before they churn and simulate the financial impact of proactive retention strategies.
+Customer retention is significantly more cost-effective than customer acquisition in the telecommunications industry. **Advanced-Predictive-Telco-Churn-Retention-Engine
+** is an end-to-end Machine Learning and Business Intelligence solution designed to identify high-risk customers before they churn and simulate the financial impact of proactive retention strategies.
 
 ## 🧠 The Machine Learning Engine
 Standard models struggled with the highly imbalanced nature of the dataset (where loyal customers heavily outnumbered churners). To solve this:
