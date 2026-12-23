@@ -1,0 +1,78 @@
+{
+  "winning_model": "LogReg_SMOTE",
+  "optimal_threshold": 0.5,
+  "risk_tiers": {
+    "High": 0.5,
+    "Medium": 0.28
+  },
+  "num_cols": [
+    "SeniorCitizen",
+    "tenure",
+    "MonthlyCharges",
+    "TotalCharges",
+    "Total_Active_Services",
+    "Avg_Monthly_Spend",
+    "Charge_Growth_Ratio",
+    "Charges_Per_Service",
+    "Has_AutoPay",
+    "Is_MonthToMonth"
+  ],
+  "cat_cols": [
+    "gender",
+    "Partner",
+    "Dependents",
+    "PhoneService",
+    "MultipleLines",
+    "InternetService",
+    "OnlineSecurity",
+    "OnlineBackup",
+    "DeviceProtection",
+    "TechSupport",
+    "StreamingTV",
+    "StreamingMovies",
+    "Contract",
+    "PaperlessBilling",
+    "PaymentMethod"
+  ],
+  "cv_benchmark": [
+    {
+      "Model": "LogReg_SMOTE",
+      "PR_AUC": 0.6549,
+      "ROC_AUC": 0.8434,
+      "Recall@0.5": 0.7893,
+      "Precision@0.5": 0.5263,
+      "F1@0.5": 0.6315
+    },
+    {
+      "Model": "CatBoost_Balanced",
+      "PR_AUC": 0.6505,
+      "ROC_AUC": 0.8422,
+      "Recall@0.5": 0.7585,
+      "Precision@0.5": 0.5405,
+      "F1@0.5": 0.6312
+    },
+    {
+      "Model": "LightGBM_Balanced",
+      "PR_AUC": 0.6449,
+      "ROC_AUC": 0.8396,
+      "Recall@0.5": 0.7378,
+      "Precision@0.5": 0.5455,
+      "F1@0.5": 0.6272
+    },
+    {
+      "Model": "LightGBM_SMOTE",
+      "PR_AUC": 0.6334,
+      "ROC_AUC": 0.8357,
+      "Recall@0.5": 0.6033,
+      "Precision@0.5": 0.6042,
+      "F1@0.5": 0.6037
+    }
+  ],
+  "holdout_test_metrics": {
+    "pr_auc": 0.6316,
+    "roc_auc": 0.8406,
+    "recall": 0.7968,
+    "precision": 0.5042,
+    "f1": 0.6176
+  }
+}
